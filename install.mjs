@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Cross-platform zero-dependency installer for gpt-image-skill.
  * Installs the `gpt-image` skill into ~/.agents/skills/gpt-image (auto-discovered
@@ -86,8 +88,12 @@ Options:
     process.exit(1);
   }
 
+  const licenseSrc = path.join(__dirname, 'LICENSE');
   for (const dst of destinations) {
     copyDirRecursive(SKILL_SRC, dst);
+    if (fs.existsSync(licenseSrc)) {
+      fs.copyFileSync(licenseSrc, path.join(dst, 'LICENSE'));
+    }
     if (process.platform !== 'win32') {
       fs.chmodSync(path.join(dst, 'scripts', 'imagegen.mjs'), 0o755);
     }

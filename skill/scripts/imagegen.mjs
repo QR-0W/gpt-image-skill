@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
 /**
  * Zero-dependency CLI for GPT Image generation, editing, and multi-turn refinement.
  * Works with any OpenAI-compatible /v1/images/generations & /v1/images/edits endpoint.

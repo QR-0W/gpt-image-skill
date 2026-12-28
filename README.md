@@ -1,5 +1,7 @@
 # gpt-image-skill
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](./LICENSE)
+
 零依赖、跨平台（Windows / macOS / Linux）的 **GPT Image 2.6 / 2.5 Agent Skill + CLI**，原生兼容所有支持 `~/.agents/skills/` 规范的 AI Agent 客户端：
 - **DeepSeek Harness（DSH Desktop / CLI / 远端执行节点）**
 - **Codex（CLI / Desktop）**
@@ -77,3 +79,7 @@ node ~/.agents/skills/gpt-image/scripts/imagegen.mjs history
 ```bash
 node --test test/imagegen.test.mjs
 ```
+
+## License
+
+This project is licensed under the **MIT + No Capture License (`MITNC-1.1`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.1`) — see [LICENSE](./LICENSE) for details.
